@@ -5,21 +5,21 @@
 class Mcpbus < Formula
   desc "MCPBus: Turn OpenAPI Spec into MCP Server in Code-mode. MCPBus is a must-have tool for any Agentic AI Developer or Forward Deployed AI Engineer. It is distributed as a stand alone, highly optimized binary, available for all major platforms and OS. Install the binary, run a single command, and get your MCP-server up and running in Code-mode in 1 second. No generated SDKs, no NodeJS, no Python, no VMs.'"
   homepage "https://mcpbus.io"
-  version "1.4.0"
+  version "1.8.8"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.mcpbus.io/releases/v1.4.0/mcpbus_1.4.0_darwin_amd64.tar.gz"
-      sha256 "9c031b76e61eec8ac02175fc071f5e0d08665e49416c55d394e8b832190f8b2a"
+      url "https://downloads.mcpbus.io/releases/v1.8.8/mcpbus_1.8.8_darwin_amd64.tar.gz"
+      sha256 "0e111b8fdbbf5b17f12c84b14ca4ea24e370fb7aa8f6337ea757232c318187e5"
 
       define_method(:install) do
         bin.install "mcpbus"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.mcpbus.io/releases/v1.4.0/mcpbus_1.4.0_darwin_arm64.tar.gz"
-      sha256 "e7ccbed4590bb43659b70ced19b399878ace4902bb122b66e4bee9da2c7fe35d"
+      url "https://downloads.mcpbus.io/releases/v1.8.8/mcpbus_1.8.8_darwin_arm64.tar.gz"
+      sha256 "db34f601aa217846dd31df7f784b65b3f754e4a453b8aa244a968dfae67a3084"
 
       define_method(:install) do
         bin.install "mcpbus"
@@ -29,15 +29,15 @@ class Mcpbus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://downloads.mcpbus.io/releases/v1.4.0/mcpbus_1.4.0_linux_amd64.tar.gz"
-      sha256 "beb16e26b5fb9435c3460166ac7d23eed9c783d6e9f4e1acf98a59f4e55ab5b7"
+      url "https://downloads.mcpbus.io/releases/v1.8.8/mcpbus_1.8.8_linux_amd64.tar.gz"
+      sha256 "0f23ab19e64247f088dc35147fb4da408bc451ea44afc7a74a6536c01dd62377"
       define_method(:install) do
         bin.install "mcpbus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://downloads.mcpbus.io/releases/v1.4.0/mcpbus_1.4.0_linux_arm64.tar.gz"
-      sha256 "daeac82e6a99940dbba4c45d377a2501ea87c3b6e12c9ce43d7a34be120ab6a3"
+      url "https://downloads.mcpbus.io/releases/v1.8.8/mcpbus_1.8.8_linux_arm64.tar.gz"
+      sha256 "4f72ada174368532a1460d9e1cf8eb9b554ee52068c272a93e24da033c205b74"
       define_method(:install) do
         bin.install "mcpbus"
       end
